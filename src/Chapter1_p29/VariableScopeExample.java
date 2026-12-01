@@ -6,6 +6,8 @@ public class VariableScopeExample {
         if (v1>10){
             int v2 = v1-10;
         }
-//        int v3= v1+v2+5;
+        int v2= 3;
+        int v3= v1+v2+5;
+        System.out.println(v1+v2+v3);
     }
 }
