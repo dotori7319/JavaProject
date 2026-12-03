@@ -11,6 +11,7 @@ public class LongExample {
         }
 
         mathScores[1][0]=80;
+        mathScores[1][1]=102;
         mathScores[1][2]=99;
 
         for(int i=0;i< mathScores.length;i++) {
