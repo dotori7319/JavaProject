@@ -1,4 +1,4 @@
-package Jeongol;
+package Jeongol.NewNeoManU;
 
 import java.util.Scanner;
 
