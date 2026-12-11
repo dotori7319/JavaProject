@@ -16,9 +16,13 @@ public class Member implements Cloneable{
     }
 
     protected Object clone() throws CloneNotSupportedException{
+        //먼저 얕은 복제를 하여 name, age를 복제한다
         var cloned = (Member) super.clone();
+        //scores를 깊은 복제한다
         cloned.scores = Arrays.copyOf(this.scores, this.scores.length);
+        //car를 깊은 복제한다
         cloned.car = new Car(this.car.model);
+        //깊은 복제된 Member 객체를 리턴
         return cloned;
     }
     public Member getMember(){
